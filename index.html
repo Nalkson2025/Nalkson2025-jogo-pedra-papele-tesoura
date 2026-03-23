@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Pedra papel e tesoura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <h1>Pedra papel e tesoura</h1>
+    </div>
+
+    <div class="placar">
+        <p>🏆 Placar</p>
+        <p><span id="nome1">Jogador 1</span>: <span id="p1">0</span></p>
+        <p><span id="nome2">Jogador 2</span>: <span id="p2">0</span></p>
+    </div>
+
+    <h2 id="resultado">Escolha uma opção</h2>
+
+    <div id="menu">
+        <button onclick="criarSala()">Criar Sala</button>
+        <button onclick="entrarSala()">Entrar em Sala</button>
+    </div>
+
+    <p id="info"></p>
+
+    <div class="botao">
+        <button data-escolha="tesoura">✌</button>
+        <button data-escolha="pedra">👊</button>
+        <button data-escolha="papel">🖐</button>
+    </div>
+</body>
+<script type="module" src="script.js"></script>
+
+</html>
